@@ -1,0 +1,2 @@
+model,reviews_processed,successful_reviews,failed_reviews,batch_time_seconds,total_request_time_seconds,total_retry_count,total_retry_wait_seconds,total_parse_time_seconds,inter_review_wait_seconds,other_overhead_seconds,average_batch_time_per_review_seconds
+claude-haiku-5-5,50,50,0,102.10272287501721,92.10427016916219,0,0.0,0.0022582950186915696,9.988615709065925,0.007578701770398766,2.042054457500344
