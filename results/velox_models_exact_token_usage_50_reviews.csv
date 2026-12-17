@@ -1,0 +1,6 @@
+provider,model,total_reviews,total_input_tokens,total_output_tokens,total_tokens
+Anthropic,Claude Haiku 5.5,50,50109,8389,58498
+Groq,GPT-OSS 120B,50,34299,24824,59123
+Groq,GPT-OSS 20B,50,34299,55130,89429
+Ollama,Llama 3.2,50,28437,5482,33919
+Ollama,Qwen3 4B,50,27954,176459,204413

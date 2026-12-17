@@ -1,0 +1,6 @@
+provider,model,total_reviews,avg_duration,avg_input_tokens,avg_output_tokens,total_input_tokens,total_output_tokens
+Anthropic,Claude Haiku 5.5,50,1.842085403383244,1002.18,167.78,50109,8389
+Groq,GPT-OSS 120B,50,1.14276470036,685.98,496.48,34299,24824
+Groq,GPT-OSS 20B,50,1.29362148792,685.98,1102.6,34299,55130
+Ollama,Llama 3.2,50,2.19205355834,568.74,109.64,28437,5482
+Ollama,Qwen3 4B,50,124.35961543418,559.08,3529.18,27954,176459
